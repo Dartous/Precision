@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e32da2ba60f6aa142b0dbb0c281f2d0d, type: 3}
+  m_Name: BossTurtle
+  m_EditorClassIdentifier: 
+  hp: 4
+  shootForce: 16
+  timeBetweenAttacks: 1
+  sightRange: 100
+  attackRange: 6
+  walkPointRange: 7
+  damage: 1
+  enemy: 1
+  damagable: 1
+  forceAffected: 0
+  bullet: {fileID: 5404157376493548953, guid: c0562a363ef23f94d9597ee3fdad6a47, type: 3}
